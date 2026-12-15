@@ -96,7 +96,7 @@ The project is developed with AI-assisted implementation and documentation under
 
 ## Licence
 
-Apache License 2.0 is planned for original project code; the licence file will be added before code is published. Third-party benchmark materials remain subject to their respective licences.
+Original project code is licensed under the [Apache License 2.0](LICENSE). Third-party benchmark materials remain subject to their respective licences.
 
 ## Maintainer
 
