@@ -2,7 +2,7 @@
 
 A research-oriented framework for evaluating the correctness and reliability of AI-generated Java software patches beyond conventional test suite pass rates.
 
-**Status:** Early-stage research project. This repository currently defines the research scope and planned evaluation protocol; implementation and empirical results are not yet available.
+**Status:** Early-stage research project. The research protocol and initial Java outcome-classification model are available. The execution harness, benchmark integration and empirical results are not yet available.
 
 ## Motivation
 
@@ -78,10 +78,21 @@ Public benchmark / deterministic fixtures
 
 Start with a small command-line evaluator and deterministic fixtures. Model adapters, dashboards and service infrastructure are optional later extensions, justified by experimental needs.
 
+## Build and test
+
+Requires JDK 21 and Maven 3.9 or later.
+
+```bash
+mvn test
+```
+
+The initial domain model records each evaluation stage and classifies the resulting evidence. Unit tests cover candidate failures, incomplete validation, operational errors, and invalid stage ordering. This code does not yet execute candidate patches or benchmark experiments.
+
 ## Development roadmap
 
 - [x] Define research scope and initial evaluation protocol.
-- [ ] Establish Java build, domain model and deterministic test fixtures.
+- [x] Establish Java build and initial evidence domain model.
+- [ ] Add deterministic defect and patch fixtures.
 - [ ] Implement candidate execution and structured outcome recording.
 - [ ] Integrate a pinned Defects4J pilot environment.
 - [ ] Implement independent validation and regression checks.
