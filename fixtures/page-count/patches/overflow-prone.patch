@@ -1,0 +1,10 @@
+--- a/src/PageCount.java
++++ b/src/PageCount.java
+@@ -3,6 +3,6 @@
+     private PageCount() {}
+ 
+     public static int calculate(int items, int pageSize) {
+-        return items / pageSize;
++        return (items + pageSize - 1) / pageSize;
+     }
+ }

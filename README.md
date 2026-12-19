@@ -2,7 +2,7 @@
 
 A research-oriented framework for evaluating the correctness and reliability of AI-generated Java software patches beyond conventional test suite pass rates.
 
-**Status:** Early-stage research project. The research protocol and initial Java outcome-classification model are available. The execution harness, benchmark integration and empirical results are not yet available.
+**Status:** Early-stage research project. The research protocol, initial Java outcome-classification model and first synthetic defect fixture are available. The execution harness, benchmark integration and empirical results are not yet available.
 
 ## Motivation
 
@@ -88,11 +88,15 @@ mvn test
 
 The initial domain model records each evaluation stage and classifies the resulting evidence. Unit tests cover candidate failures, incomplete validation, operational errors, and invalid stage ordering. This code does not yet execute candidate patches or benchmark experiments.
 
+## Synthetic fixtures
+
+The [page-count fixture](fixtures/page-count/README.md) includes a buggy Java implementation, original and independent tests, and three hand-authored patches illustrating rejection, independent contradiction and support by available tests. These are deterministic sanity checks, not empirical AI evaluation results.
+
 ## Development roadmap
 
 - [x] Define research scope and initial evaluation protocol.
 - [x] Establish Java build and initial evidence domain model.
-- [ ] Add deterministic defect and patch fixtures.
+- [x] Add initial deterministic defect and patch fixtures.
 - [ ] Implement candidate execution and structured outcome recording.
 - [ ] Integrate a pinned Defects4J pilot environment.
 - [ ] Implement independent validation and regression checks.
